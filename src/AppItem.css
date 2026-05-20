@@ -1,0 +1,19 @@
+.list2 {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-right: 15px;
+    list-style: none;
+    height: 150px;
+    width: 150px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.img2 {
+    height: 55px;
+    width: 55px;
+}
